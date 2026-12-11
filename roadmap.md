@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Add the December 31, 2026 / January 2–3, 2027 New Year Conference to the popup and Announcements page and verify its schedule
+
 - [x] Add November 10–13 fasting and prayer poster to the Announcements page and popup
 - [x] Change fasting and prayer dates to November 24 – December 31, 2026
 - [x] Remove the expired November 11–12 class cancellation note from popup and page

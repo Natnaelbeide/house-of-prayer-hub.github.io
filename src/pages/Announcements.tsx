@@ -38,7 +38,7 @@ export default function Announcements() {
         <div ref={cardsRef} className="container px-4">
           <div className="max-w-3xl mx-auto space-y-6">
             {([
-              ...upcomingPrograms.filter((program) => program.id === "fasting-prayer-november").map((program) => ({
+              ...upcomingPrograms.filter((program) => ["new-year-conference", "fasting-prayer-november"].includes(program.id)).map((program) => ({
                 title: program.title,
                 titleTi: "",
                 date: program.date,

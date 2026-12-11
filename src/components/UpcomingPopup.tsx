@@ -78,7 +78,7 @@ export default function UpcomingPopup() {
             <DialogTitle className="text-center font-heading text-2xl text-primary-foreground">
               House of Prayer Church DMV
             </DialogTitle>
-            <DialogDescription className="sr-only">Video announcements for upcoming church events.</DialogDescription>
+            <DialogDescription className="sr-only">Announcements for upcoming church events.</DialogDescription>
           </DialogHeader>
         </div>
 
@@ -92,7 +92,7 @@ export default function UpcomingPopup() {
                   className="block h-auto w-full object-contain sm:mx-auto sm:max-h-[60vh] sm:w-auto sm:max-w-full"
                 />
               </a>
-            ) : (
+            ) : program.videoUrl ? (
               <div className="aspect-video">
                 <video
                   key={program.id}
@@ -108,8 +108,8 @@ export default function UpcomingPopup() {
                   aria-label={`${program.title} video announcement`}
                 />
               </div>
-            )}
-            {program.isNew && (
+            ) : null}
+            {program.isNew && (program.posterUrl || program.videoUrl) && (
               <span className="absolute left-3 top-3 inline-flex items-center rounded-full bg-accent px-2 py-0.5 text-xs font-semibold text-accent-foreground shadow-gold">
                 New
               </span>

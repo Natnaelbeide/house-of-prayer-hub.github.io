@@ -13,7 +13,7 @@ export interface UpcomingProgram {
   time: string;
   description: string;
   descriptionTi?: string;
-  videoUrl: string;
+  videoUrl?: string;
   posterUrl?: string;
   location?: string;
   link?: string;
@@ -24,9 +24,18 @@ export interface UpcomingProgram {
 
 // Update this list whenever there is a new program or event.
 // Changing `version` will make the popup show again for returning visitors.
-export const POPUP_VERSION = "2026-11-20-remove-conference-v1";
+export const POPUP_VERSION = "2026-12-11-new-year-conference-v1";
 
 export const upcomingPrograms: UpcomingProgram[] = [
+  {
+    id: "new-year-conference",
+    title: "New Year Conference",
+    date: "December 31, 2026 · January 2 & 3, 2027",
+    time: "New Year’s Eve 6:00 PM · January 2 5:00 PM · January 3 2:00 PM",
+    description: "Join us for a three-day New Year Conference. New Year’s Eve begins at 6:00 PM with dinner and fellowship. We gather again on January 2 at 5:00 PM and January 3 at 2:00 PM.",
+    location: "3846 King St, Alexandria, VA",
+    isNew: true,
+  },
   {
     id: "fasting-prayer-november",
     title: "Fasting and Prayer",
