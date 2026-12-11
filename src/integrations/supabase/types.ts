@@ -26,6 +26,7 @@ export type Database = {
           reminders_enabled: boolean
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -59,6 +60,7 @@ export type Database = {
           notes: string | null
           phone: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -88,6 +90,7 @@ export type Database = {
           phone: string | null
           request: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string | null
