@@ -4,7 +4,6 @@ import { CheckCircle2, Clock, Flame, Loader2, Users } from "lucide-react";
 import { FunctionsHttpError } from "@supabase/supabase-js";
 import { supabase } from "@/integrations/supabase/client";
 import Layout from "@/components/Layout";
-import Seo from "@/components/Seo";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -122,12 +121,6 @@ export default function ChainPrayer() {
 
   return (
     <Layout>
-      <Seo
-        title="24/7 Chain Prayer | House of Prayer Church DMV"
-        description="Join the 24/7 chain of prayer at House of Prayer Church DMV. Choose an hour to cover in prayer and receive email reminders before your prayer hour."
-        path="/chain-prayer"
-      />
-
       <section className="relative py-28 bg-gradient-navy overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,hsl(40_60%_50%/0.2),transparent_60%)]" />

@@ -1,8 +1,7 @@
 import { useEffect, useRef } from "react";
-import { Link } from "react-router-dom";
+import { Link } from "@/lib/router-compat";
 import { MapPin, Heart, ChevronRight, Youtube, BookOpen } from "lucide-react";
 import Layout from "@/components/Layout";
-import Seo from "@/components/Seo";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 import logo from "@/assets/logo.png";
 import heroBg from "@/assets/hero-bg.jpg";
@@ -38,7 +37,7 @@ export default function Index() {
 
   return (
     <Layout>
-      <Seo title="House of Prayer Church DMV | FAPIM Alexandria, VA" description="Worship with House of Prayer Church DMV in Alexandria, VA. Sunday 2:00 PM, Friday night prayer 6:30 PM, Wednesday ministers class online." path="/" />
+
       {/* Hero */}
       <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
         <img
@@ -54,7 +53,7 @@ export default function Index() {
         <div className="absolute inset-0 bg-gradient-hero" />
         <div ref={contentRef} className="relative z-10 text-center px-4 max-w-3xl mx-auto will-change-transform">
           <div className="mb-8 animate-fade-in-up flex justify-center" style={{ animationDelay: "0.1s" }}>
-            <div className="relative rounded-full bg-primary-foreground/85 backdrop-blur-sm p-1 shadow-[0_0_60px_rgba(191,140,44,0.45)] ring-[2px] ring-accent/60 animate-[glow-pulse_4s_ease-in-out_infinite]">
+            <div className="relative rounded-full bg-primary-foreground/85 backdrop-blur-xs p-1 shadow-[0_0_60px_rgba(191,140,44,0.45)] ring-[2px] ring-accent/60 animate-[glow-pulse_4s_ease-in-out_infinite]">
               <img
                 src={logo}
                 alt="FAPIM Logo"

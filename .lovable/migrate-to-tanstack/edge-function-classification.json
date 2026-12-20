@@ -1,0 +1,8 @@
+{"functions": [
+  {"name": "announcement-audio", "classification": "internal-only", "signal": "called from src/components/AnnouncementAudio.tsx; custom streaming response; moved to src/routes/api/announcement-audio.ts", "outcome": "migrated"},
+  {"name": "auth-email-hook", "classification": "webhook receiver", "signal": "verifies x-lovable-signature", "outcome": "left"},
+  {"name": "chain-prayer-reminders", "classification": "cron target", "signal": "hourly pg_cron job; no src/ call sites", "outcome": "left"},
+  {"name": "chain-prayer-signup", "classification": "Deno-only dependency", "signal": "shared Deno email templates and SMS helper (_shared) also used by the cron reminders", "outcome": "left"},
+  {"name": "preview-transactional-email", "classification": "unknown", "signal": "no internal call sites", "outcome": "left"},
+  {"name": "submit-prayer-request", "classification": "Deno-only dependency", "signal": "shared Deno email templates (_shared/transactional-email-templates)", "outcome": "left"}
+]}

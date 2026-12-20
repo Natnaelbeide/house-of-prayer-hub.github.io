@@ -1,7 +1,6 @@
 import Layout from "@/components/Layout";
-import Seo from "@/components/Seo";
 import { ArrowLeft, BookOpen, Quote, Sparkles } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link } from "@/lib/router-compat";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 
 type Lesson = {
@@ -110,7 +109,7 @@ export default function BibleLessons() {
 
   return (
     <Layout>
-      <Seo title="Bible Lessons | House of Prayer Church DMV" description="Bible lesson materials for children and youth at House of Prayer Church DMV in Alexandria, VA." path="/children-youth/bible-lessons" />
+
       <section className="relative py-28 bg-gradient-navy overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,hsl(40_60%_50%/0.2),transparent_60%)]" />

@@ -7,6 +7,11 @@
 - Keep announcement content in sync in both `src/data/upcomingPrograms.ts` (popup) and `src/pages/Announcements.tsx` (page), and bump `POPUP_VERSION` when an event's details change so returning visitors see it once more. Why: the popup and the page are separate lists and drift otherwise.
 - Bible lessons are dated `Sunday, [Month] [Day], [Year]` and listed newest first.
 
+## Stack
+- The web app runs on TanStack Start (file routes in `src/routes/`, site-wide head tags in `src/routes/__root.tsx`, per-page SEO through `seoHead()` from `src/lib/seo.ts` in each route's `head()`). Why: the owner approved the upgrade so a phone app can be added in this project.
+- Page components stay in `src/pages/` and navigate through `@/lib/router-compat`; route files only wire a page to its URL and head tags.
+- Styles live in `src/styles.css` (Tailwind v4, oklch tokens); web fonts load from a `<link>` in `__root.tsx`, never a CSS `@import`.
+
 ## Backend
 - Refer to the backend as Lovable Cloud / database / auth / functions / storage in anything the user reads.
 

@@ -1,7 +1,6 @@
-import { Link } from "react-router-dom";
+import { Link } from "@/lib/router-compat";
 import { BookOpen, CheckCircle2, Clock3, Moon, Sun, Sunrise } from "lucide-react";
 import Layout from "@/components/Layout";
-import Seo from "@/components/Seo";
 import { Button } from "@/components/ui/button";
 import { readingPlan, type ReadingDay } from "@/data/readingPlan";
 import heroBg from "@/assets/hero-bg.jpg";
@@ -59,13 +58,13 @@ function getSessions(day: ReadingDay): ReadingSession[] {
   const sections = [chapters.slice(0, 4), chapters.slice(4, 8), chapters.slice(8)];
 
   return sections.map((section, index) => ({
-    label: sessionDetails[index].label,
-    time: sessionDetails[index].time,
+    label: sessionDetails[index]?.label ?? "",
+    time: sessionDetails[index]?.time ?? "",
     readings: condenseReadings(section),
   }));
 }
 
-const articleSchema = {
+export const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: "How to Read the Bible in 90 Days",
@@ -86,15 +85,6 @@ const articleSchema = {
 export default function BibleReadingGuide() {
   return (
     <Layout>
-      <Seo
-        title="How to Read the Bible in 90 Days | House of Prayer DMV"
-        description="Follow a complete 90-day Bible reading guide with morning, afternoon and evening readings from House of Prayer Church DMV."
-        path="/how-to-read-the-bible-in-90-days"
-        image={churchPhoto.url}
-        type="article"
-        schema={articleSchema}
-      />
-
       <article className="bg-background">
         <header className="relative min-h-[68vh] flex items-end overflow-hidden">
           <img
@@ -164,7 +154,7 @@ export default function BibleReadingGuide() {
                   </div>
                   <div className="space-y-4">
                     {getSessions(day).map((session, index) => {
-                      const Icon = sessionDetails[index].icon;
+                      const Icon = sessionDetails[index]?.icon ?? Sunrise;
                       return (
                         <div key={session.label} className="grid grid-cols-[2rem_1fr] gap-3">
                           <div className="flex h-8 w-8 items-center justify-center rounded-full bg-muted text-primary">

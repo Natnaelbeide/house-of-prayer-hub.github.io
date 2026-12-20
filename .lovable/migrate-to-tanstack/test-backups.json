@@ -1,0 +1,8 @@
+{
+  "files": [
+    "example.test.ts",
+    "fasting-announcement.test.ts",
+    "new-year-conference.test.ts",
+    "setup.ts"
+  ]
+}

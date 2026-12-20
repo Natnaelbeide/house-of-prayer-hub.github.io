@@ -1,4 +1,4 @@
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation } from "@/lib/router-compat";
 import { ArrowRight } from "lucide-react";
 
 type L = { to: string; label: string; blurb: string };
@@ -38,8 +38,9 @@ const ExploreMore = () => {
         <div className="grid gap-4 sm:grid-cols-3">
           {keys.map((k) => {
             const l = ALL[k];
+            if (!l) return null;
             return (
-              <Link key={l.to} to={l.to} className="group rounded-xl border border-border bg-card p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-accent hover:shadow-md">
+              <Link key={l.to} to={l.to} className="group rounded-xl border border-border bg-card p-5 shadow-xs transition hover:-translate-y-0.5 hover:border-accent hover:shadow-md">
                 <div className="flex items-center justify-between font-heading font-semibold text-primary">
                   {l.label}
                   <ArrowRight className="h-4 w-4 text-accent transition group-hover:translate-x-1" />

@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
-import { Link } from "react-router-dom";
+import { Link } from "@/lib/router-compat";
 import Layout from "@/components/Layout";
-import Seo from "@/components/Seo";
 import { readingPlan } from "@/data/readingPlan";
 import { Check, BookOpen, ChevronDown, ChevronUp } from "lucide-react";
 
@@ -63,7 +62,7 @@ export default function BibleTracker() {
 
   return (
     <Layout>
-      <Seo title="90-Day Bible Reading Tracker | House of Prayer Church DMV" description="Read the whole Bible in 90 days with our day-by-day plan. Track your progress, add notes and finish the journey with the church." path="/bible-tracker" />
+
       <section className="py-12 bg-background">
         <div className="container px-4 max-w-2xl">
           <h1 className="font-heading text-3xl sm:text-4xl font-bold text-center text-foreground mb-2">
@@ -113,7 +112,7 @@ export default function BibleTracker() {
           {/* Day List */}
           <div className="space-y-2">
             {readingPlan.map((day) => (
-              <div key={day.day} className="bg-card rounded-lg border border-border shadow-sm overflow-hidden">
+              <div key={day.day} className="bg-card rounded-lg border border-border shadow-xs overflow-hidden">
                 <div className="flex items-center gap-3 p-4">
                   <button
                     onClick={() => toggleDay(day.day)}
@@ -162,7 +161,7 @@ export default function BibleTracker() {
                       value={noteText}
                       onChange={(e) => setNoteText(e.target.value)}
                       placeholder="Add a note for this day..."
-                      className="w-full p-3 rounded-lg border border-border bg-card text-foreground text-sm resize-none h-20 focus:outline-none focus:ring-2 focus:ring-accent"
+                      className="w-full p-3 rounded-lg border border-border bg-card text-foreground text-sm resize-none h-20 focus:outline-hidden focus:ring-2 focus:ring-accent"
                     />
                     <button
                       onClick={() => saveNote(day.day)}
@@ -171,7 +170,7 @@ export default function BibleTracker() {
                       Save Note
                     </button>
                     {state.notes[day.day] && (
-                      <p className="mt-2 text-xs text-muted-foreground italic bg-card p-2 rounded">
+                      <p className="mt-2 text-xs text-muted-foreground italic bg-card p-2 rounded-sm">
                         📝 {state.notes[day.day]}
                       </p>
                     )}

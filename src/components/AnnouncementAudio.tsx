@@ -3,7 +3,7 @@ import { createParser } from "eventsource-parser";
 import { Loader2, Square, Volume2 } from "lucide-react";
 import { toast } from "sonner";
 
-const ENDPOINT = `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/announcement-audio`;
+const ENDPOINT = "/api/announcement-audio";
 
 interface AnnouncementAudioProps {
   text: string;
@@ -73,7 +73,6 @@ export default function AnnouncementAudio({ text, label = "Listen" }: Announceme
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          apikey: import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY,
         },
         body: JSON.stringify({ text }),
         signal: controller.signal,

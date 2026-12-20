@@ -20,3 +20,5 @@
 - [x] Add the Holy Spirit Fire Conference poster to the popup and Announcements page
 - [ ] Second leaflet Ge'ez line (ንኢየሱስ ንምርኻብ ንዑ…) still awaits the user's correction
 - [ ] Publish the site (popup return, popup sizing, arrow visibility, map fixes)
+- [x] Upgrade the website to TanStack Start (done December 20, 2026)
+- [ ] Add the phone app for the App Store and Google Play — starts on the owner's next message

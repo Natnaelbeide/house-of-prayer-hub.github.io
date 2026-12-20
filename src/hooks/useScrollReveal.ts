@@ -16,7 +16,7 @@ export function useScrollReveal<T extends HTMLElement = HTMLDivElement>(
 
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) {
+        if (entry?.isIntersecting) {
           el.style.opacity = "1";
           el.style.transform = "translateY(0)";
           observer.unobserve(el);
