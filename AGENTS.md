@@ -17,3 +17,8 @@
 
 ## Print & marketing artifacts
 - A visual artifact gets a written design philosophy document first, then the artifact, then QA: convert every page to an image and inspect each one before delivery. Why: layout defects (clipped text, gaps, broken glyphs) only show up visually.
+
+## Phone app
+- The phone app lives in `expo/` and reads announcements, service times and the prayer chain only through operations under `src/routes/api/public/`, called from the generated `expo/lib/api.gen.ts`. Why: installed apps then follow the website's announcement list without a new store release.
+- The phone app's forms (prayer request, chain prayer sign-up, School of Ministry registration) open the matching website page instead of posting from the phone. Why: an open phone route that sends texts or email could be called in a loop by anyone; a native form needs sign-in or a stored rate limit first.
+- `expo/lib/reading-plan.ts` is a copy of `src/data/readingPlan.ts`, and `expo/lib/church.ts` repeats the address, giving number and social links from the website pages: change both sides together.

@@ -21,6 +21,9 @@ import { Route as ServicesRouteImport } from './routes/services'
 import { Route as ApiAnnouncementAudioRouteImport } from './routes/api/announcement-audio'
 import { Route as ChildrenYouthIndexRouteImport } from './routes/children-youth/index'
 import { Route as ChildrenYouthBibleLessonsRouteImport } from './routes/children-youth/bible-lessons'
+import { Route as ApiPublicChurchFeedRouteImport } from './routes/api/public/church-feed'
+import { Route as ApiPublicPrayerChainRouteImport } from './routes/api/public/prayer-chain'
+import { Route as ApiPublicVersionRouteImport } from './routes/api/public/version'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -84,6 +87,21 @@ const ChildrenYouthBibleLessonsRoute =
     path: '/children-youth/bible-lessons',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ApiPublicChurchFeedRoute = ApiPublicChurchFeedRouteImport.update({
+  id: '/api/public/church-feed',
+  path: '/api/public/church-feed',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicPrayerChainRoute = ApiPublicPrayerChainRouteImport.update({
+  id: '/api/public/prayer-chain',
+  path: '/api/public/prayer-chain',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicVersionRoute = ApiPublicVersionRouteImport.update({
+  id: '/api/public/version',
+  path: '/api/public/version',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -98,6 +116,9 @@ export interface FileRoutesByFullPath {
   '/api/announcement-audio': typeof ApiAnnouncementAudioRoute
   '/children-youth/bible-lessons': typeof ChildrenYouthBibleLessonsRoute
   '/children-youth/': typeof ChildrenYouthIndexRoute
+  '/api/public/church-feed': typeof ApiPublicChurchFeedRoute
+  '/api/public/prayer-chain': typeof ApiPublicPrayerChainRoute
+  '/api/public/version': typeof ApiPublicVersionRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -112,6 +133,9 @@ export interface FileRoutesByTo {
   '/api/announcement-audio': typeof ApiAnnouncementAudioRoute
   '/children-youth/bible-lessons': typeof ChildrenYouthBibleLessonsRoute
   '/children-youth': typeof ChildrenYouthIndexRoute
+  '/api/public/church-feed': typeof ApiPublicChurchFeedRoute
+  '/api/public/prayer-chain': typeof ApiPublicPrayerChainRoute
+  '/api/public/version': typeof ApiPublicVersionRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -127,6 +151,9 @@ export interface FileRoutesById {
   '/api/announcement-audio': typeof ApiAnnouncementAudioRoute
   '/children-youth/bible-lessons': typeof ChildrenYouthBibleLessonsRoute
   '/children-youth/': typeof ChildrenYouthIndexRoute
+  '/api/public/church-feed': typeof ApiPublicChurchFeedRoute
+  '/api/public/prayer-chain': typeof ApiPublicPrayerChainRoute
+  '/api/public/version': typeof ApiPublicVersionRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -143,6 +170,9 @@ export interface FileRouteTypes {
     | '/api/announcement-audio'
     | '/children-youth/bible-lessons'
     | '/children-youth/'
+    | '/api/public/church-feed'
+    | '/api/public/prayer-chain'
+    | '/api/public/version'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -157,6 +187,9 @@ export interface FileRouteTypes {
     | '/api/announcement-audio'
     | '/children-youth/bible-lessons'
     | '/children-youth'
+    | '/api/public/church-feed'
+    | '/api/public/prayer-chain'
+    | '/api/public/version'
   id:
     | '__root__'
     | '/'
@@ -171,6 +204,9 @@ export interface FileRouteTypes {
     | '/api/announcement-audio'
     | '/children-youth/bible-lessons'
     | '/children-youth/'
+    | '/api/public/church-feed'
+    | '/api/public/prayer-chain'
+    | '/api/public/version'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -186,6 +222,9 @@ export interface RootRouteChildren {
   ApiAnnouncementAudioRoute: typeof ApiAnnouncementAudioRoute
   ChildrenYouthBibleLessonsRoute: typeof ChildrenYouthBibleLessonsRoute
   ChildrenYouthIndexRoute: typeof ChildrenYouthIndexRoute
+  ApiPublicChurchFeedRoute: typeof ApiPublicChurchFeedRoute
+  ApiPublicPrayerChainRoute: typeof ApiPublicPrayerChainRoute
+  ApiPublicVersionRoute: typeof ApiPublicVersionRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -274,6 +313,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ChildrenYouthBibleLessonsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/public/church-feed': {
+      id: '/api/public/church-feed'
+      path: '/api/public/church-feed'
+      fullPath: '/api/public/church-feed'
+      preLoaderRoute: typeof ApiPublicChurchFeedRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/prayer-chain': {
+      id: '/api/public/prayer-chain'
+      path: '/api/public/prayer-chain'
+      fullPath: '/api/public/prayer-chain'
+      preLoaderRoute: typeof ApiPublicPrayerChainRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/version': {
+      id: '/api/public/version'
+      path: '/api/public/version'
+      fullPath: '/api/public/version'
+      preLoaderRoute: typeof ApiPublicVersionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -290,6 +350,9 @@ const rootRouteChildren: RootRouteChildren = {
   ApiAnnouncementAudioRoute: ApiAnnouncementAudioRoute,
   ChildrenYouthBibleLessonsRoute: ChildrenYouthBibleLessonsRoute,
   ChildrenYouthIndexRoute: ChildrenYouthIndexRoute,
+  ApiPublicChurchFeedRoute: ApiPublicChurchFeedRoute,
+  ApiPublicPrayerChainRoute: ApiPublicPrayerChainRoute,
+  ApiPublicVersionRoute: ApiPublicVersionRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

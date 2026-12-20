@@ -21,4 +21,6 @@
 - [ ] Second leaflet Ge'ez line (ንኢየሱስ ንምርኻብ ንዑ…) still awaits the user's correction
 - [ ] Publish the site (popup return, popup sizing, arrow visibility, map fixes)
 - [x] Upgrade the website to TanStack Start (done December 20, 2026)
-- [ ] Add the phone app for the App Store and Google Play — starts on the owner's next message
+- [x] Add the phone app (This Week, Read, Pray, Visit) sharing the website's announcements and prayer chain
+- [ ] Phone app: native prayer request and chain sign-up forms — waits on a stored rate limit or sign-in; they open the website for now
+- [ ] Phone app: publish to the App Store and Google Play — waits on the owner's Apple and Google developer accounts
