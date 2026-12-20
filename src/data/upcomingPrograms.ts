@@ -4,6 +4,7 @@ import fridayPrayerVideo from "@/assets/announcements/friday-prayer.mp4.asset.js
 import ministersClassVideo from "@/assets/announcements/ministers-class.mp4.asset.json";
 import fastingPoster from "@/assets/announcements/fasting-prayer-november.jpg.asset.json";
 import fastingVideo from "@/assets/announcements/fasting-prayer.mp4.asset.json";
+import newYearPoster from "@/assets/announcements/new-year-conference-2027.jpg.asset.json";
 
 export interface UpcomingProgram {
   id: string;
@@ -24,7 +25,7 @@ export interface UpcomingProgram {
 
 // Update this list whenever there is a new program or event.
 // Changing `version` will make the popup show again for returning visitors.
-export const POPUP_VERSION = "2026-12-11-new-year-conference-v1";
+export const POPUP_VERSION = "2026-12-20-new-year-conference-poster-v1";
 
 export const upcomingPrograms: UpcomingProgram[] = [
   {
@@ -33,6 +34,7 @@ export const upcomingPrograms: UpcomingProgram[] = [
     date: "December 31, 2026 · January 2 & 3, 2027",
     time: "New Year’s Eve 6:00 PM · January 2 5:00 PM · January 3 2:00 PM",
     description: "Join us for a three-day New Year Conference. New Year’s Eve begins at 6:00 PM with dinner and fellowship. We gather again on January 2 at 5:00 PM and January 3 at 2:00 PM.",
+    posterUrl: newYearPoster.url,
     location: "3846 King St, Alexandria, VA",
     isNew: true,
   },
