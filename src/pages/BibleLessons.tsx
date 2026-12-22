@@ -10,12 +10,32 @@ type Lesson = {
   scripture: string;
   summary: string;
   application: string;
+  encouragement?: string;
   memoryVerse: string;
   memoryVerseRef: string;
   takeaway: string;
+  closing?: string;
 };
 
 const lessons: Lesson[] = [
+  {
+    title: "The Greatest Gift of All \u2014 Jesus Christ",
+    date: "Sunday, December 20, 2026",
+    scripture: "Luke 2:1–20; John 3:16–17",
+    summary:
+      "This week in Sunday School, our children learned about the true meaning of Christmas and the greatest gift God has given humanity \u2014 His Son, Jesus Christ.",
+    application:
+      "Through the story of Jesus' birth, the children explored God's unconditional love, the importance of humility, and the gift of salvation. They learned that Christmas is more than receiving presents and celebrating traditions; it is a celebration of God's love, grace, and the hope of eternal life through Jesus Christ.",
+    encouragement:
+      "The children were encouraged to express their gratitude to God by demonstrating kindness, generosity, compassion, and love toward others.",
+    memoryVerse:
+      "\u201CFor God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.\u201D",
+    memoryVerseRef: "John 3:16",
+    takeaway:
+      "The greatest gift of Christmas is Jesus Christ. Let us celebrate His birth by growing in faith, living in His love, and sharing His goodness with others.",
+    closing:
+      "Merry Christmas! May the love, peace, and joy of our Lord Jesus Christ fill our hearts, homes, and families.",
+  },
   {
     title: "What Are You Planting in Your Heart?",
     date: "Sunday, October 25, 2026",
@@ -153,7 +173,10 @@ export default function BibleLessons() {
               <h2 className="font-heading text-3xl font-bold text-foreground mb-5">{lesson.title}</h2>
 
               <p className="text-muted-foreground leading-relaxed mb-4">{lesson.summary}</p>
-              <p className="text-muted-foreground leading-relaxed mb-8">{lesson.application}</p>
+              <p className={`text-muted-foreground leading-relaxed ${lesson.encouragement ? "mb-4" : "mb-8"}`}>{lesson.application}</p>
+              {lesson.encouragement && (
+                <p className="text-muted-foreground leading-relaxed mb-8">{lesson.encouragement}</p>
+              )}
 
               <div className="rounded-xl border border-border bg-muted/60 p-6 mb-6">
                 <p className="flex items-center gap-2 text-sm font-semibold uppercase tracking-widest text-accent mb-3">
@@ -171,6 +194,11 @@ export default function BibleLessons() {
                 </p>
                 <p className="text-foreground font-medium leading-relaxed">{lesson.takeaway}</p>
               </div>
+              {lesson.closing && (
+                <p className="mt-6 text-center font-heading text-lg font-semibold text-accent leading-relaxed">
+                  {lesson.closing}
+                </p>
+              )}
             </article>
           ))}
         </div>
