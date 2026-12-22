@@ -238,7 +238,7 @@
     "src/lib/api-auth.server.ts": "sha256:d021271dc0a50f3a082f494753c2dd8256bb6a0cfd2b501dc6c5830a55d4ea14",
     "src/lib/api-route.ts": "sha256:329612f84a59df70d8ffd91640bb35d99fb8adaab52d1a785ce5b2f804d4ad9c",
     "src/lib/supabase-auth-api.server.ts": "sha256:c86f204e028cd834405e3e73045f139f12f423650c89774eb2a4857ccac9904e",
-    "src/routes/api/public/church-feed.ts": "sha256:166ec24fe7a9e71d11c2c4750bcdbbb5bea570b8327c8f8516720e8c2d05970e",
+    "src/routes/api/public/church-feed.ts": "sha256:287728727816b68e8c1df02f640f193fa8a05341762b4121069036804d61f393",
     "src/routes/api/public/prayer-chain.ts": "sha256:2f367e9aafb759bb7b86644f8e121f4b3de7b41984bc84e63ca317396cc04a31",
     "src/routes/api/public/version.ts": "sha256:a0e9680baf0700f6716d068920d21c470034b70aa4461ab38f1d02f25bf5c49b"
   }

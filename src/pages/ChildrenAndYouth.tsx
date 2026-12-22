@@ -1,11 +1,13 @@
 import Layout from "@/components/Layout";
-import { Users, BookOpen, Heart, Sparkles } from "lucide-react";
+import { Users, BookOpen, Heart, Sparkles, Quote, ArrowRight } from "lucide-react";
 import { Link } from "@/lib/router-compat";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
+import { lessons } from "@/data/bibleLessons";
 
 export default function ChildrenAndYouth() {
   const introRef = useScrollReveal();
   const programsRef = useScrollReveal();
+  const latestLesson = lessons[0];
 
   return (
     <Layout>
@@ -79,6 +81,55 @@ export default function ChildrenAndYouth() {
           </div>
         </div>
       </section>
+
+      {/* Latest Bible lesson */}
+      {latestLesson && (
+        <section className="py-24 bg-background border-t border-border">
+          <div className="container px-4 max-w-3xl mx-auto">
+            <div className="text-center mb-10">
+              <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-2">Bible Lessons</p>
+              <h2 className="font-heading text-4xl font-bold text-foreground">This Week's Lesson</h2>
+              <div className="w-16 h-1 bg-gradient-gold mx-auto rounded-full mt-4" />
+            </div>
+            <article className="bg-card rounded-2xl p-6 sm:p-10 shadow-card border border-border">
+              <p className="text-sm font-semibold text-accent mb-2">{latestLesson.date}</p>
+              <h3 className="font-heading text-2xl sm:text-3xl font-bold text-foreground mb-2">{latestLesson.title}</h3>
+              <p className="text-sm font-semibold uppercase tracking-wide text-muted-foreground mb-5">{latestLesson.scripture}</p>
+              <p className="text-muted-foreground leading-relaxed mb-4">{latestLesson.summary}</p>
+              <p className="text-muted-foreground leading-relaxed mb-4">{latestLesson.application}</p>
+              {latestLesson.encouragement && (
+                <p className="text-muted-foreground leading-relaxed mb-4">{latestLesson.encouragement}</p>
+              )}
+              <div className="rounded-xl border border-border bg-muted/60 p-6 mt-6 mb-6">
+                <p className="flex items-center gap-2 text-sm font-semibold uppercase tracking-widest text-accent mb-3">
+                  <Quote size={16} /> Memory Verse
+                </p>
+                <p className="font-heading text-xl text-foreground italic leading-relaxed">{latestLesson.memoryVerse}</p>
+                <p className="text-sm font-semibold text-accent mt-2">— {latestLesson.memoryVerseRef}</p>
+              </div>
+              <div className="rounded-xl border border-accent/30 bg-accent/5 p-6">
+                <p className="flex items-center gap-2 text-sm font-semibold uppercase tracking-widest text-accent mb-3">
+                  <Sparkles size={16} /> Weekly Takeaway
+                </p>
+                <p className="text-foreground font-medium leading-relaxed">{latestLesson.takeaway}</p>
+              </div>
+              {latestLesson.closing && (
+                <p className="mt-6 text-center font-heading text-lg font-semibold text-accent leading-relaxed">
+                  {latestLesson.closing}
+                </p>
+              )}
+              <div className="mt-8 text-center">
+                <Link
+                  to="/children-youth/bible-lessons"
+                  className="inline-flex min-h-11 items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
+                >
+                  See all Bible lessons <ArrowRight size={16} />
+                </Link>
+              </div>
+            </article>
+          </div>
+        </section>
+      )}
 
       {/* Call to Action */}
       <section className="py-24 bg-gradient-navy text-primary-foreground">

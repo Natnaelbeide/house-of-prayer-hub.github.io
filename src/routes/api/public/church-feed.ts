@@ -75,7 +75,7 @@ export const Route = createFileRoute("/api/public/church-feed")({
               website: site,
               chainPrayerSignup: `${site}/chain-prayer`,
               prayerRequest: `${site}/giving`,
-              bibleLessons: `${site}/children-youth`,
+              bibleLessons: `${site}/children-youth/bible-lessons`,
             },
           };
         },
