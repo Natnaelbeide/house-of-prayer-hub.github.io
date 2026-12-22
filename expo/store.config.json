@@ -1,0 +1,33 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "House of Prayer DMV",
+        "subtitle": "Church, Chain Prayer, Bible Pl",
+        "description": "Stay connected to your church family and keep prayer at the center of your week.\n\nHouse of Prayer DMV brings your church community into one simple app. See the latest announcements as soon as they are posted, and open any one for the full details.\n\nJoin the 24/7 chain prayer. The prayer screen shows the hours of the around-the-clock prayer chain, with times given in Eastern Time, so you can find a slot and pray along with others. It is anchored in 1 Thessalonians 5:17.\n\nGrow in the Word with the 90-day reading plan. Open any day of the plan and read at your own pace.\n\nPlanning a visit? Get directions to the church, send an email, open the church website, and find the children and youth Bible lessons, all in one place.\n\nWhether you are a long-time member or a first-time guest, the app keeps you close to what is happening and helps you pray and read every day.",
+        "keywords": [
+          "christian",
+          "faith",
+          "worship",
+          "devotional",
+          "scripture",
+          "announcements",
+          "directions",
+          "youth",
+          "ministry"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "House of Prayer DMV",
+        "shortDescription": "Church announcements, 24/7 chain prayer, and a 90-day Bible reading plan.",
+        "fullDescription": "House of Prayer DMV is the app for staying close to your church family and keeping prayer part of every day.\n\nChurch announcements\nNew announcements appear right on the home screen. Open any of them to read the full details, so nothing about church life slips past you.\n\nChain prayer, around the clock\nThe 24/7 chain is inspired by 1 Thessalonians 5:17, the call to pray without ceasing. Hours are shown in Eastern Time, which makes it simple to find a time and join others. The content is presented in Tigrinya.\n\n90-day Bible reading plan\nWork through Scripture one day at a time. Each day of the plan has its own page, helping you build a steady habit of daily reading.\n\nPlan your visit\nNew here, or coming back after a while? Get directions to the church with one tap, send the team an email, or open the church website. You can also find children and youth Bible lessons for the younger members of your family.\n\nWhy members use it\n- One place for news, reading, and visitor information\n- Clear times for the around-the-clock chain\n- A structured plan for daily devotion\n- Quick links to get in touch\n\nDownload it to pray, read, and stay connected with your community in the Washington, DC, Maryland, and Virginia area."
+      }
+    }
+  }
+}
